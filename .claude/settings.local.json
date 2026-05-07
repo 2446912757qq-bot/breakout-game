@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm cache *)",
+      "Bash(npx vite *)",
+      "Bash(gh auth *)",
+      "Bash(git *)"
+    ]
+  }
+}
